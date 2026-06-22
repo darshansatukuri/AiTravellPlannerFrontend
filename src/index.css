@@ -21,6 +21,7 @@ body {
 /* welcome page */
 .welcome-container {
   height: 200vh;
+  width:100vw;
  
 }
 
@@ -37,8 +38,8 @@ body {
 
 .image-background-container{
   height:430px;
-  width:430px;
   background-color:white;
+  width:430px;
   display:flex;
   flex-direction:column;
   justify-content:center;
@@ -704,9 +705,9 @@ background: #0f172a;
   }
 
   .image-background-container{
-   max-width:100%;
-   min-width:20vw;
-    max-height:10vh;
+   max-width:80%;
+   min-width:3vw;
+    max-height:20vh;
     flex-direction: row;
    justify-content: space-between;
    align-items:center;
@@ -717,18 +718,18 @@ background: #0f172a;
 
   .images-container{
     max-width:90vw;
-    max-height:40px;
+    max-height:40vw;
     display:flex;
-   flex-direction: row;
+   flex-direction: column;
    justify-content: space-between;
    align-items:center;
    gap:10px;
-   margin-top:10px;
+   margin:20px;
    padding:10px;
   }
   .welcome-Image{
-    max-height:150px;
-    max-width:300px;
+    max-height:95%;
+    max-width:500px;
   }
 }
 
