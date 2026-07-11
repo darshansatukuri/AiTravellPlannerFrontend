@@ -163,23 +163,23 @@ const Dashboard = () => {
                 <div className="budget-grid">
                   <div className="budget-item">
                     <div className="label">Transport</div>
-                    <div className="value">Rs {selectedTrip.estimatedBudget?.transport || 0}</div>
+                    <div className="value">$ {selectedTrip.estimatedBudget?.transport || 0}</div>
                   </div>
                   <div className="budget-item">
                     <div className="label">Accommodation</div>
-                    <div className="value">Rs {selectedTrip.estimatedBudget?.accommodation || 0}</div>
+                    <div className="value">$ {selectedTrip.estimatedBudget?.accommodation || 0}</div>
                   </div>
                   <div className="budget-item">
                     <div className="label">Food</div>
-                    <div className="value">Rs {selectedTrip.estimatedBudget?.food || 0}</div>
+                    <div className="value">$ {selectedTrip.estimatedBudget?.food || 0}</div>
                   </div>
                   <div className="budget-item">
                     <div className="label">Activities</div>
-                    <div className="value">Rs {selectedTrip.estimatedBudget?.activities || 0}</div>
+                    <div className="value">$ {selectedTrip.estimatedBudget?.activities || 0}</div>
                   </div>
                 </div>
                 <div className="total-budget">
-                  Total: Rs {selectedTrip.estimatedBudget?.total || 0}
+                  Total: $ {selectedTrip.estimatedBudget?.total || 0}
                 </div>
               </div>
 
