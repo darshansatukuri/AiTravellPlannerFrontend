@@ -22,9 +22,10 @@ const Welcome = () => {
       <br/>
       <p className="text-focus-in">Start planning your next adventure today</p>
       <br/>
+      <a><button className="before-Register-btn">Before Register Check User Manual</button></a>
+      <br/>
       <a href="/register" className="get-started-btn roll-in-left">Get Started</a>
       </div>
-     
      <div className="images-container bounce-in-top">
       <div className="image-background-container">
         <img src ="https://res.cloudinary.com/dmesipub7/image/upload/v1782016348/image-16_hki6gm.jpg" alt="image" className="welcome-Image"/>
