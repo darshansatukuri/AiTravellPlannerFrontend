@@ -22,7 +22,7 @@ const Welcome = () => {
       <br/>
       <p className="text-focus-in">Start planning your next adventure today</p>
       <br/>
-      <a><button className="before-Register-btn">Before Register Check User Manual</button></a>
+      <a href="https://drive.google.com/file/d/1EbnIZnQquEI5DQuBJezwslKDjJ8nXKaz/view?usp=drivesdk" target="_blank"><button className="before-Register-btn">Before Register Check User Manual</button></a>
       <br/>
       <a href="/register" className="get-started-btn roll-in-left">Get Started</a>
       </div>
