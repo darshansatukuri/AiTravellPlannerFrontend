@@ -848,3 +848,160 @@ background: #0f172a;
   background-color:#19dcea;
   color:#272f3c;
 }
+
+/* Welcome page: fluid desktop layout */
+.welcome-container {
+  min-height: 100vh;
+  height: auto;
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 3rem;
+}
+
+.welcome-nav {
+  min-height: 88px;
+  height: auto;
+  padding: 0.75rem clamp(1rem, 4vw, 3rem);
+}
+
+.login-register-links {
+  margin-right: 0;
+}
+
+.images-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2rem);
+  width: min(92%, 1320px);
+  margin: 0 auto;
+}
+
+.image-background-container {
+  width: auto;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  box-shadow: 2px 3px 16px 3px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.welcome-Image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-background-container:hover {
+  transform: translateY(-0.5rem) scale(1.03);
+}
+
+.welcome-content {
+  width: min(88%, 900px);
+  min-height: 500px;
+  height: auto;
+  margin: clamp(2rem, 6vw, 4rem) auto;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.welcome-content h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+.welcome-content p {
+  max-width: 720px;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.6;
+}
+
+/* Tablet: two gallery cards with the last card centered */
+@media screen and (max-width: 992px) {
+  .welcome-content {
+    min-height: 440px;
+  }
+
+  .images-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(88%, 760px);
+  }
+
+  .image-background-container:last-child {
+    grid-column: 1 / -1;
+    width: min(100%, 370px);
+    justify-self: center;
+  }
+}
+
+/* Mobile: stack navigation, actions, and gallery without horizontal overflow */
+@media screen and (max-width: 640px) {
+  .welcome-container {
+    padding-bottom: 2rem;
+  }
+
+  .welcome-nav {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .login-register-links {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .login-link,
+  .register-link {
+    flex: 1;
+    max-width: 150px;
+  }
+
+  .welcome-content {
+    width: calc(100% - 2rem);
+    min-height: 0;
+    margin: 2rem auto;
+  }
+
+  .welcome-content h1 {
+    font-size: 2rem;
+  }
+
+  .before-Register-btn,
+  .get-started-btn {
+    width: min(100%, 300px);
+  }
+
+  .images-container {
+    grid-template-columns: 1fr;
+    width: calc(100% - 2rem);
+  }
+
+  .image-background-container,
+  .image-background-container:last-child {
+    width: 100%;
+    grid-column: auto;
+  }
+
+  .image-background-container:hover {
+    transform: scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .color-change-5x,
+  .bounce-in-top,
+  .roll-in-left,
+  .tracking-in-expand,
+  .text-focus-in {
+    animation: none;
+  }
+
+  .image-background-container {
+    transition: none;
+  }
+}
